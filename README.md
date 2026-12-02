@@ -15,6 +15,18 @@ Patrick Long | James Madison University | CIS/BSAN 498, AI for Business | Fall 2
 
 I wanted to see how far I could take a recurring business task before it needed human judgment. A fictional bank gave me a setting where a wrong number, missed source failure, or premature escalation has a clear consequence.
 
+## How I build with AI
+
+I don't build with one coding assistant. I combine several: Claude Code, Codex, Gemini through Antigravity, Grok (the Grok CLI and my Grok Bot), local Qwen and Inkling 2 Mini models that I run with llama.cpp on my own Mac mini, and other open source tools. I chose the business problems and directed the design and controls, and I review what each tool produces before I keep it.
+
+These tools worked on this project:
+
+- Claude Code built the Lab 6 alert tracker in Python from a spec prompt I wrote first. Claude Opus 5.5 was the model behind it. The tracker itself does not call a language model when it runs.
+- Codex drafted both A4 spec prompts, for the tracker and the escalation workflow, before the A4 code was written. An AI coding assistant then helped with the A4 Python code, but my original A4 folder does not record which one.
+- Claude on claude.ai (Sonnet 5, Sonnet 5.5 and Opus 5.5), Claude Skills and Claude Cowork supported the course work samples (A2, Labs 2 to 5, IC-4 and the A3 site). Claude ran the labs, drafted content and charts, and redid the recounts, and I checked the results.
+
+This portfolio copy was prepared by Codex, reviewed independently by Grok (a different model family), and orchestrated and leak-screened by Claude Code, with me directing and approving the work.
+
 ## Project index
 
 | Assignment | What it does | Tech | Status |
@@ -52,8 +64,6 @@ flowchart LR
 ## How it works
 
 A4 tracks source freshness and flags failed observations. A candidate must meet a minimum rise and a maturity-specific floor. A second source check precedes draft generation, and an approved memo requires a matching recorded reply. Lab 6 uses stable advisory and product identifiers to avoid repeating alerts. It reports source status alongside new advisories.
-
-Claude and Claude Code assisted the original course work, including implementation, drafts, and testing support. I chose the business problems and directed the design and controls. Codex helped package, sanitize, and verify this portfolio edition.
 
 ## Quickstart and tests
 

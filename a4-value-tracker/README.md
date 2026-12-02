@@ -11,6 +11,6 @@ With Python 3.12 and the packages in `requirements.txt` installed, run `python s
 - Suppress another active notice until an 8-basis-point increase above the prior notice. A drop below the floor clears its active state.
 - Bind a recorded draft receipt to its exact content and PDF hash. Check the reply sender, thread, and timestamp before staging an approved memo. The demo profile uses fictional names and example.org addresses.
 
-`tracker.py` ingests the feed, `escalation.py` handles approval state, `store.py` persists runs, and `report.py` renders PDFs. Claude Code assisted the original implementation.
+`tracker.py` ingests the feed, `escalation.py` handles approval state, `store.py` persists runs, and `report.py` renders PDFs. Codex drafted the spec prompts before implementation, and an AI coding assistant helped with the code. See [How I build with AI](../README.md#how-i-build-with-ai).
 
 Optional `probe` and `preview` commands fetch the public feed for the configured year. The scheduled dates are the original classroom window. The workflow stages files locally and contains no outbound transport.
