@@ -17,15 +17,15 @@ I wanted to see how far I could take a recurring business task before it needed 
 
 ## How I build with AI
 
-I don't build with one coding assistant. I combine several: Claude Code, Codex, Gemini through Antigravity, Grok (the Grok CLI and my Grok Bot), local Qwen and Inkling 2 Mini models that I run with llama.cpp on my own Mac mini, and other open source tools. I chose the business problems and directed the design and controls, and I review what each tool produces before I keep it.
+I don't build with one coding assistant. I combine several: Claude Code, Codex, Gemini through Antigravity, Grok (the Grok CLI and my Grok Bot), local Qwen models, Inkling 2 Mini models that I run with llama.cpp on my own Mac mini, and other open source tools. That is my general practice. Not every one of them worked on this project.
 
-These tools worked on this project:
+These tools worked on this project. I chose the business problems and directed the design and controls.
 
 - Claude Code built the Lab 6 alert tracker in Python from a spec prompt I wrote first. Claude Opus 5.5 was the model behind it. The tracker itself does not call a language model when it runs.
 - Codex drafted both A4 spec prompts, for the tracker and the escalation workflow, before the A4 code was written. An AI coding assistant then helped with the A4 Python code, but my original A4 folder does not record which one.
-- Claude on claude.ai (Sonnet 5, Sonnet 5.5 and Opus 5.5), Claude Skills and Claude Cowork supported the course work samples (A2, Labs 2 to 5, IC-4 and the A3 site). Claude ran the labs, drafted content and charts, and redid the recounts, and I checked the results.
+- Claude (Sonnet 5 and Sonnet 5.5 on claude.ai, and Opus 5.5), with Claude Skills and Claude Cowork, supported the course work samples (A2, Labs 2 to 5, IC-4, IC-5 and the A3 site). Claude ran or helped run the labs, drafted content and charts, recounted the Lab 4 report and re-summed the A2 chart values. Each project's README and the A3 site's notes on how each piece was made give the details.
 
-This portfolio copy was prepared by Codex, reviewed independently by Grok (a different model family), and orchestrated and leak-screened by Claude Code, with me directing and approving the work.
+This portfolio copy was prepared by Codex, reviewed independently by Grok (a different model family), and orchestrated and leak-screened by Claude Code.
 
 ## Project index
 
