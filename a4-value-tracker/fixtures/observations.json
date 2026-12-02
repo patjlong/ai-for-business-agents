@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "BC_1MONTH": "4.24",
+    "BC_3MONTH": "4.30",
+    "BC_6MONTH": "4.46",
+    "BC_1YEAR": "4.61",
+    "BC_2YEAR": "4.69"
+  },
+  "variants": {
+    "qualified": {
+      "BC_1MONTH": "4.30"
+    },
+    "moved_only": {
+      "BC_3MONTH": "4.33"
+    },
+    "wrong_sender_candidate": {
+      "BC_3MONTH": "4.38"
+    },
+    "below_floor_on_refetch": {
+      "BC_1MONTH": "4.26"
+    },
+    "missing_field": {
+      "BC_1MONTH": null
+    }
+  }
+}

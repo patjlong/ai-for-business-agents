@@ -1,0 +1,109 @@
+{
+  "tracker": {
+    "name": "Sandbridge Alert Tracker",
+    "version": "1.0",
+    "build_path": "Path A (Claude Code + Python)",
+    "model": "Claude Opus 5.5"
+  },
+  "organization": "Sandbridge Bank & Trust (fictional)",
+  "prepared_for": "Information Security Operations, Sandbridge Bank & Trust",
+  "timezone": "America/New_York",
+  "data_store": "data/state.json",
+  "output_dir": "output",
+  "log_dir": "logs",
+  "http": {
+    "timeout_seconds": 45,
+    "retries": 2,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) SandbridgeAlertTracker/1.0"
+  },
+  "report": {
+    "title": "Alert Update Summary",
+    "verification_notice": "Confirm advisory details at the linked vendor source before acting.",
+    "critical_cvss_threshold": 9.0
+  },
+  "sources": [
+    {
+      "id": "windows",
+      "name": "Windows",
+      "type": "msrc_cvrf",
+      "url": "https://api.msrc.microsoft.com/cvrf/v3.0/updates",
+      "release_note_url": "https://msrc.microsoft.com/update-guide/releaseNote/{doc_id}",
+      "lookback_days": 40,
+      "products": [
+        {
+          "label": "Windows 11 24H2 (x64)",
+          "match": "Windows 11 Version 24H2 for x64-based Systems"
+        },
+        {
+          "label": "Windows 11 25H2 (x64)",
+          "match": "Windows 11 Version 25H2 for x64-based Systems"
+        }
+      ]
+    },
+    {
+      "id": "ios",
+      "name": "Apple iOS",
+      "type": "apple_security_releases",
+      "url": "https://support.apple.com/en-us/100100",
+      "lookback_days": 60,
+      "products": [
+        {
+          "label": "iOS 27",
+          "match": "iOS 27"
+        },
+        {
+          "label": "iOS 26",
+          "match": "iOS 26"
+        }
+      ]
+    },
+    {
+      "id": "fortinet",
+      "name": "Fortinet PSIRT",
+      "category": "Network and security devices",
+      "type": "fortinet_rss",
+      "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
+      "lookback_days": 30,
+      "products": [
+        {
+          "label": "FortiOS / FortiGate",
+          "match": [
+            "FortiOS",
+            "FortiGate"
+          ]
+        },
+        {
+          "label": "FortiClient VPN",
+          "match": [
+            "FortiClient"
+          ]
+        },
+        {
+          "label": "FortiProxy",
+          "match": [
+            "FortiProxy"
+          ]
+        },
+        {
+          "label": "FortiAuthenticator",
+          "match": [
+            "FortiAuthenticator"
+          ]
+        },
+        {
+          "label": "FortiWeb",
+          "match": [
+            "FortiWeb"
+          ]
+        },
+        {
+          "label": "FortiManager / FortiAnalyzer",
+          "match": [
+            "FortiManager",
+            "FortiAnalyzer"
+          ]
+        }
+      ]
+    }
+  ]
+}

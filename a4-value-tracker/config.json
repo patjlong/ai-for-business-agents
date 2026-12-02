@@ -1,0 +1,74 @@
+{
+  "organization": "Sandbridge Bank & Trust (fictional)",
+  "prepared_for": "Morgan Ellis, Sandbridge Treasury (fictional)",
+  "generated_by": "Sandbridge Value Tracker",
+  "escalation_agent": "Sandbridge Escalation Review",
+  "approver": "Avery Reed",
+  "last_name": "Reed",
+  "timezone": "America/New_York",
+  "source": {
+    "name": "U.S. Treasury Daily Par Yield Curve",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "documentation": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
+    "as_of_field": "NEW_DATE",
+    "max_age_days": 7
+  },
+  "rule": {
+    "minimum_rise_bp": 3,
+    "repeat_above_notice_bp": 8
+  },
+  "run_dates": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "items": [
+    {
+      "id": "t1m",
+      "item": "1-month Treasury par yield",
+      "field": "BC_1MONTH",
+      "unit": "percent",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "review_floor": "4.28"
+    },
+    {
+      "id": "t3m",
+      "item": "3-month Treasury par yield",
+      "field": "BC_3MONTH",
+      "unit": "percent",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "review_floor": "4.36"
+    },
+    {
+      "id": "t6m",
+      "item": "6-month Treasury par yield",
+      "field": "BC_6MONTH",
+      "unit": "percent",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "review_floor": "4.48"
+    },
+    {
+      "id": "t1y",
+      "item": "1-year Treasury par yield",
+      "field": "BC_1YEAR",
+      "unit": "percent",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "review_floor": "4.63"
+    },
+    {
+      "id": "t2y",
+      "item": "2-year Treasury par yield",
+      "field": "BC_2YEAR",
+      "unit": "percent",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "review_floor": "4.72"
+    }
+  ],
+  "mail_profile": {
+    "inbox": "tracker@example.org",
+    "approver": "avery.reed@example.org",
+    "review_archive": "review-archive@example.org"
+  }
+}

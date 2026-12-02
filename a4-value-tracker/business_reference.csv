@@ -1,0 +1,6 @@
+item_id,item,business_use,target_or_budget,unit,criticality,owner,decision_deadline
+t1m,1-month Treasury par yield,Review near-term funding benchmark assumptions,4.28,percent,High,Treasury Funding Desk,Next business day by noon ET
+t3m,3-month Treasury par yield,Review short-term funding and promotional deposit scenario,4.36,percent,High,Asset-Liability Management,Next business day by noon ET
+t6m,6-month Treasury par yield,Review the six-month deposit scenario benchmark,4.48,percent,Medium,Deposit Pricing Team,Next business day by noon ET
+t1y,1-year Treasury par yield,Review one-year funding sensitivity assumptions,4.63,percent,Medium,Asset-Liability Management,Next business day by noon ET
+t2y,2-year Treasury par yield,Review the longer end of the short-term comparison curve,4.72,percent,Low,Treasury Analytics,Next business day by noon ET

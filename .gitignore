@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env*
+!.env.example
+node_modules/
+runtime/
+output/
+logs/
+/lab6-alert-tracker/data/
+*.db
+*.sqlite*
+*.bak
+._*
+.DS_Store

@@ -1,0 +1,6 @@
+source_id,source,source_url,observation,decision
+X1,"BLS Occupational Outlook Handbook, Loan Officers",https://www.bls.gov/ooh/business-and-financial/loan-officers.htm,HTTP 403 (HTML title: Access Denied) to the automated request.,Used the O*NET pages (also U.S. Department of Labor) for job descriptions instead.
+X2,FFIEC Cybersecurity Awareness page,https://www.ffiec.gov/cybersecurity.htm,HTTP 403 (HTML title: CAPTCHA Error | FFIEC).,Not bypassed. CISA covers the security requirement.
+X3,"FFIEC IT Examination Handbook, Information Security",https://ithandbook.ffiec.gov/it-booklets/information-security/,HTTP 403 (HTML title: CAPTCHA Error | FFIEC).,Not bypassed. Could be opened by hand in a browser later.
+X4,FS-ISAC home page,https://www.fsisac.com/,"HTTP 200, HTML title: FS-ISAC | Advancing cybersecurity for the global financial system.","Loaded, not used. Two CISA sources already meet the security requirement."
+X5,"SEC EDGAR, Atlantic Union Bankshares 10-K for 2025",https://www.sec.gov/Archives/edgar/data/883948/000088394826000021/aub-20251231x10k.htm,HTTP 403 (HTML title: SEC.gov | Your Request Originates from an Undeclared Automated Tool).,"Used the company's own annual report PDF (R09), which contains the 10-K."
