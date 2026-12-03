@@ -80,7 +80,7 @@ Both fonts ship with every standard Microsoft Office install, so files render id
 | Accent 2 (optional) | Slate Teal | `#4C7A85` | Tertiary chart series, table header shading |
 | Neutral background | Paper White | `#FAFAF8` | Report and slide background |
 
-Sandbridge Navy body/heading text on Paper White background measures about 11.6:1 contrast, clearing the WCAG AA minimum (4.5:1) with room to spare. Harbor Gold and Slate Teal are for accents and chart elements only  -  don't use either as body text color, since neither reliably passes AA contrast on its own.
+Sandbridge Navy body/heading text on Paper White background measures about 11.6:1 contrast, clearing the WCAG AA minimum (4.5:1) with room to spare. Harbor Gold and Slate Teal are for accents and chart elements only. Don't use either as body text color: Harbor Gold measures about 2.96:1 and fails AA, and Slate Teal measures about 4.54:1, which passes by too little to rely on.
 
 ## Workflow
 
